@@ -231,7 +231,7 @@ export default function KasirTabletPage() {
     router.push('/');
   };
 
-  const categories = ['Semua', 'Paket', 'Daging', 'Ayam', 'Ikan', 'Sayur', 'Minuman'];
+  const categories = ['Semua', 'Paket', 'Daging', 'Ayam', 'Ikan', 'Sayur', 'Minuman', 'Lainnya'];
   const filteredProducts = products.filter((p) => category === 'Semua' || p.category === category);
 
   return (

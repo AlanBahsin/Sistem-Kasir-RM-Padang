@@ -787,13 +787,13 @@ export default function AdminDashboardPage() {
       {showAddMenu && (
         <div className="fixed inset-0 bg-black/60 flex items-center justify-center p-4 z-50">
           <form onSubmit={handleCreateMenu} className="bg-white rounded-3xl max-w-md w-full p-6 space-y-4 text-stone-900">
-            <h2 className="text-xl font-bold">Tambah Menu Lauk Baru</h2>
+            <h2 className="text-xl font-bold">Tambah Menu Lauk / Item Baru</h2>
             <div>
-              <label className="block text-xs font-bold text-stone-600 mb-1">Nama Lauk / Minuman</label>
+              <label className="block text-xs font-bold text-stone-600 mb-1">Nama Menu / Item</label>
               <input
                 type="text"
                 required
-                placeholder="Contoh: Cincang Daging Sapi"
+                placeholder="Contoh: Kerupuk Jangek / Es Batu"
                 value={newMenu.name}
                 onChange={(e) => setNewMenu({ ...newMenu, name: e.target.value })}
                 className="w-full p-3 border border-stone-300 rounded-xl"
@@ -813,6 +813,7 @@ export default function AdminDashboardPage() {
                   <option value="Ikan">Ikan</option>
                   <option value="Sayur">Sayur</option>
                   <option value="Minuman">Minuman</option>
+                  <option value="Lainnya">Lainnya</option>
                 </select>
               </div>
               <div>
@@ -880,7 +881,7 @@ export default function AdminDashboardPage() {
           <form onSubmit={handleSaveEditMenu} className="bg-white rounded-3xl max-w-md w-full p-6 space-y-4 text-stone-900">
             <h2 className="text-xl font-bold">Edit Harga & Detail Menu</h2>
             <div>
-              <label className="block text-xs font-bold text-stone-600 mb-1">Nama Lauk / Minuman</label>
+              <label className="block text-xs font-bold text-stone-600 mb-1">Nama Menu / Item</label>
               <input
                 type="text"
                 required
@@ -903,6 +904,7 @@ export default function AdminDashboardPage() {
                   <option value="Ikan">Ikan</option>
                   <option value="Sayur">Sayur</option>
                   <option value="Minuman">Minuman</option>
+                  <option value="Lainnya">Lainnya</option>
                 </select>
               </div>
               <div>
@@ -987,6 +989,7 @@ export default function AdminDashboardPage() {
                 <option value="Ikan">Kategori Ikan</option>
                 <option value="Sayur">Kategori Sayur</option>
                 <option value="Minuman">Kategori Minuman</option>
+                <option value="Lainnya">Kategori Lainnya</option>
               </select>
             </div>
 
